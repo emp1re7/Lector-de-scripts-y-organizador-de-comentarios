@@ -1,0 +1,46 @@
+FR - 10 - Creamos un array donde guardamos todos los idiomas.
+FR - 20 - Guardamos en esta variable el número de scripts que hay 
+FR - 30 - Función para limpiar las referencias existentes en cualquier idioma del script
+FR - 40 - Eliminamos cualquier referencia previa
+FR - 50 - Sobrescribimos el archivo con el contenido limpio
+FR - 60 - Asignamos a esta variable el nombre de los archivos con las referencias
+FR - 70 - Comprobamos si hay archivos ya creados, para no añadir basura
+FR - 80 - Limpiamos las referencias previas
+FR - 90 - Verificamos si el archivo existe y es legible
+FR - 100 - Mientras leamos una línea se itera el bucle
+FR - 110 - \!/bin/bash ]]; then
+FR - 120 - Si la línea contiene un comentario
+FR - 130 - Extraemos el código antes del comentario
+FR - 140 - Extraemos el comentario
+FR - 150 - Eliminamos los espacios en blanco al principio del comentario
+FR - 160 - Metemos las referencias en los ficheros
+FR - 170 - Añadimos la referencia al inicio de la línea de código
+FR - 180 - Escribimos el nuevo contenido en el archivo original
+FR - 190 - Asignamos a esta variable el nombre de los archivos con las referencias
+FR - 200 - Comprobamos si hay archivos ya creados, para no añadir basura
+FR - 210 - Limpiamos las referencias previas
+FR - 220 - Verificamos si el archivo existe y es legible
+FR - 230 - Mientras leamos una línea se itera el bucle
+FR - 240 - \!/bin/bash ]]; then
+FR - 250 - Si la línea contiene un comentario
+FR - 260 - Extraemos el código antes del comentario
+FR - 270 - Extraemos el comentario
+FR - 280 - Eliminamos los espacios en blanco al principio del comentario
+FR - 290 - Metemos las referencias en los ficheros
+FR - 300 - Añadimos la referencia al inicio de la línea de código
+FR - 310 - Escribimos el nuevo contenido en el archivo original
+FR - 320 - El comando PS3 crea un menú 
+FR - 330 - Selecciona la opción que se ha introducido
+FR - 340 - Será la opción 1
+FR - 350 - Seleccionamos el archivo que ha elegido el usuario
+FR - 360 - Comprobamos que la variable archivo no está vacía, es decir, que efectivamente está leyendo un archivo
+FR - 370 - Y esta la opción 2
+FR - 380 - Mientras leamos una línea se itera el bucle
+FR - 390 - \!/bin/bash ]]; then
+FR - 400 - Si la línea contiene un comentario
+FR - 410 - Extraemos el código antes del comentario
+FR - 420 - Extraemos el comentario
+FR - 430 - Eliminamos los espacios en blanco al principio del comentario
+FR - 440 - Metemos las referencias en los ficheros
+FR - 450 - Añadimos la referencia al inicio de la línea de código
+FR - 460 - Escribimos el nuevo contenido en el archivo original

@@ -1,0 +1,22 @@
+SP - 10 - Creamos un array donde guardamos todos los idiomas.
+SP - 20 - Guardamos en esta variable el número de scripts que hay 
+SP - 30 - signamos a esta variable el nombre de los archivos con las referencias
+SP - 40 - Comprobamos si hay archivos ya creados, para no añadir basura
+SP - 50 - Verificamos si el archivo existe y es legible
+SP - 60 - Mientras leamos una línea se itera el bucle
+SP - 70 - !/bin/bash
+SP - 80 - \!/bin/bash ]]; then
+SP - 90 - .*[^[:space:]] ]]; then
+SP - 100 - El comando PS3 crea un menú en el que podemos elegir una opción mostrando un mensaje
+SP - 110 - Seleccionamos el número que ha introducido el usuario
+SP - 120 - Seleccionamos el archivo donde introducimos los comentarios
+SP - 130 - Comprobamos que la variable (fichero) no está vacío
+SP - 140 - \!/bin/bash ]]; then
+SP - 150 - .*[^[:space:]] ]]; then
+SP - 160 - ' en la línea, extraemos el comentario
+SP - 170 - //')
+SP - 180 - Eliminamos los espacios en blanco al principio
+SP - 190 - Si el comentario es adyacente a una línea de código, extraemos el comentario
+SP - 200 - //')
+SP - 210 - Eliminamos los espacios en blanco al principio
+SP - 220 - Comprobamos que la variable comentario no está vacío, es decir, que efectivamente hay un comentario
